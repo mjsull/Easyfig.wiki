@@ -45,7 +45,7 @@ The phage features have already been added to the files provided: EcSakai.withPh
 
  
 
-4. **SPECIFY OUTPUT FILE **as described in part 1A
+4. **SPECIFY OUTPUT FILE** as described in part 1A
 
  
 
