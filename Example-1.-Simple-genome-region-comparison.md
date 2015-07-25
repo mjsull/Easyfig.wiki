@@ -1,6 +1,6 @@
 In this example we will compare two ~50 Kb prophage regions from different _Salmonella_ genomes. The files needed for this example are in Easyfig_example1_files. (available to download from http://sourceforge.net/projects/easyfig/files/)
 
-**_A: Comparison of two genomic regions._**
+#### A: Comparison of two genomic regions.
 
 1. Launch Easyfig.
 
@@ -33,7 +33,7 @@ Newport_Gifsy1_v_LT2_Gifsy1.blastn.out
  
 ![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/exam1.gif)
 
-**_B: Invert the LT2 region to obtain a clearer comparison_**
+#### B: Invert the LT2 region to obtain a clearer comparison
 
 1. Click Image on the menu bar and select Subregion
 
@@ -47,7 +47,7 @@ Newport_Gifsy1_v_LT2_Gifsy1.blastn.out
 
 ![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/exam2.gif)
 
-**_C: Colour the coding-sequence (CDS) features_** 
+#### C: Colour the coding-sequence (CDS) features
 
 1. Click Image on the menu bar and select Annotation
 
@@ -94,7 +94,7 @@ By default, gene features are shown, which is why all the features are the same 
 
  
 
-***D: Zoom in on a ~15kb subregion at one end of the sequences***
+#### D: Zoom in on a ~15kb subregion at one end of the sequences
 
  
 1. Access the subregion window from the Image dropdown menu; click on file 01 and then enter 32599 and 50099 in the Min and Max "Range" boxes located directly under the list of annotation files
