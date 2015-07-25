@@ -86,7 +86,7 @@ In the example files loaded in parts A and B, the Artemis colour codes have been
                      /protein_id="NP_461521.1"  
                      /db_xref="GI:16765906"  
                      /db_xref="GeneID:1254108"  
-                     **/colour=10**
+                     /colour=10
 
  
 
