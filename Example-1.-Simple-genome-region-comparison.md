@@ -1,4 +1,4 @@
-In this example we will compare two ~50 Kb prophage regions from different _Salmonella _genomes. The files needed for this example are in Easyfig_example1_files. (available to download from http://sourceforge.net/projects/easyfig/files/)
+In this example we will compare two ~50 Kb prophage regions from different _Salmonella_ genomes. The files needed for this example are in Easyfig_example1_files. (available to download from http://sourceforge.net/projects/easyfig/files/)
 
 **_A: Comparison of two genomic regions._**
 
@@ -31,8 +31,7 @@ Newport_Gifsy1_v_LT2_Gifsy1.blastn.out
 9. Open the folder where you saved the Easyfig image and open it with your favourite image-viewer.
 
  
-
-![example1.bmp][1]**__**
+![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/exam1.gif)
 
 **_B: Invert the LT2 region to obtain a clearer comparison_**
 
@@ -46,7 +45,7 @@ Newport_Gifsy1_v_LT2_Gifsy1.blastn.out
 
 4. **CREATE FIGURE** as described in part 1A.
 
-![example2.bmp][2]
+![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/exam2.gif)
 
 **_C: Colour the coding-sequence (CDS) features_**
 
@@ -72,7 +71,7 @@ Newport_Gifsy1_v_LT2_Gifsy1.blastn.out
 
 5. **CREATE FIGURE** as described in part 1A.
 
-![example3.bmp][3]
+![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/exam3.gif)
 
 Colours can be added to any feature from within Easyfig using a pop-up colour palette, or by adding a /colour feature qualifier to the annotation file (as has been done for these examples). The /colour qualifiers can be added using an annotation tool such as Artemis [www.sanger.ac.uk/resources/software/artemis/][4], or by editing the annotation file in a text editor. Both Artemis colour codes (0-18) and standard RGB colour codes (/colour=255 0 0) are interpreted by Easyfig.
 
@@ -130,7 +129,7 @@ IMPORTANT: remember that the second Annotation file (LT2_Gifsy.gbk) has been inv
 In the new image, the scale is still 5000 bp, but the image is zoomed in on the variable region. The minimum BLAST identity value is shown in the yellow dialog box after each figure is drawn – this can be used to calibrate the BLAST identity scale shown on the right (i.e. in this case the matches range from 100% (darkest) to 85% (lightest)). 
 
   
-![tmp1.bmp][5]
+![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/exam4.gif)
 
  
 
