@@ -16,7 +16,7 @@ In this example we will compare two ~50 Kb prophage regions from different _Salm
 
 **LOAD BLAST COMPARISON FILE:**
 
-6. Click the Add blast file (** …** ) immediately underneath "Blast files" box; navigate to the Easyfig_example1_files folder and select:
+6. Click the Add blast file immediately underneath "Blast files" box; navigate to the Easyfig_example1_files folder and select:
 
 Newport_Gifsy1_v_LT2_Gifsy1.blastn.out
 
@@ -47,13 +47,9 @@ Newport_Gifsy1_v_LT2_Gifsy1.blastn.out
 
 ![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/exam2.gif)
 
-**_C: Colour the coding-sequence (CDS) features_**
+**_C: Colour the coding-sequence (CDS) features_** 
 
-**
-
- 
-
-**1. Click Image on the menu bar and select Annotation
+1. Click Image on the menu bar and select Annotation
 
  
 
@@ -73,7 +69,7 @@ Newport_Gifsy1_v_LT2_Gifsy1.blastn.out
 
 ![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/exam3.gif)
 
-Colours can be added to any feature from within Easyfig using a pop-up colour palette, or by adding a /colour feature qualifier to the annotation file (as has been done for these examples). The /colour qualifiers can be added using an annotation tool such as Artemis [www.sanger.ac.uk/resources/software/artemis/][4], or by editing the annotation file in a text editor. Both Artemis colour codes (0-18) and standard RGB colour codes (/colour=255 0 0) are interpreted by Easyfig.
+Colours can be added to any feature from within Easyfig using a pop-up colour palette, or by adding a /colour feature qualifier to the annotation file (as has been done for these examples). The /colour qualifiers can be added using an annotation tool such as (Artemis)[www.sanger.ac.uk/resources/software/artemis/], or by editing the annotation file in a text editor. Both Artemis colour codes (0-18) and standard RGB colour codes (/colour=255 0 0) are interpreted by Easyfig.
 
  
 
@@ -90,7 +86,7 @@ In the example files loaded in parts A and B, the Artemis colour codes have been
                      /protein_id="NP_461521.1"  
                      /db_xref="GI:16765906"  
                      /db_xref="GeneID:1254108"  
-**                     /colour=10**
+                     **/colour=10**
 
  
 
@@ -98,12 +94,9 @@ By default, gene features are shown, which is why all the features are the same 
 
  
 
-******D: Zoom in on a ~15kb subregion at one end of the sequences****
+***D: Zoom in on a ~15kb subregion at one end of the sequences***
 
  
-
-**
-
 1. Access the subregion window from the Image dropdown menu; click on file 01 and then enter 32599 and 50099 in the Min and Max "Range" boxes located directly under the list of annotation files
 
  
@@ -116,7 +109,7 @@ By default, gene features are shown, which is why all the features are the same 
 
 IMPORTANT: remember that the second Annotation file (LT2_Gifsy.gbk) has been inverted, This has been taken into account when entering the subregion range  
   
-4\. Close the subregion window with (close)
+4. Close the subregion window with (close)
 
  
 
@@ -124,7 +117,7 @@ IMPORTANT: remember that the second Annotation file (LT2_Gifsy.gbk) has been inv
 
  
 
-4. **CREATE FIGURE** as described in part 1A.
+5. **CREATE FIGURE** as described in part 1A.
 
 In the new image, the scale is still 5000 bp, but the image is zoomed in on the variable region. The minimum BLAST identity value is shown in the yellow dialog box after each figure is drawn – this can be used to calibrate the BLAST identity scale shown on the right (i.e. in this case the matches range from 100% (darkest) to 85% (lightest)). 
 
