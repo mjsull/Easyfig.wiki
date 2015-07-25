@@ -4,7 +4,7 @@ In this example we will compare two ~50 Kb prophage regions from different _Salm
 
 1. Launch Easyfig.
 
-**LOAD ANNOTATION FILES:**
+  **LOAD ANNOTATION FILES:**
 
 2. Click the Add feature file button immediately underneath the "Annotation files" box to navigate to the Easyfig_example1_files folder
 
@@ -14,17 +14,17 @@ In this example we will compare two ~50 Kb prophage regions from different _Salm
 
 5. Select the LT2_Gifsy.gbk file in the Easyfig_example1_files folder and click ( open )
 
-**LOAD BLAST COMPARISON FILE:**
+  **LOAD BLAST COMPARISON FILE:**
 
 6. Click the Add blast file immediately underneath "Blast files" box; navigate to the Easyfig_example1_files folder and select:
 
 Newport_Gifsy1_v_LT2_Gifsy1.blastn.out
 
-**SPECIFY OUTPUT FILE**
+  **SPECIFY OUTPUT FILE**
 
 7. Click ( Save as ), enter example1.bmp in the box and click ( Save )
 
-**CREATE FIGURE**
+  **CREATE FIGURE**
 
 8. Click ( **Create Figure** ). Easyfig progress will be displayed in the yellow dialog box.
 
@@ -107,7 +107,7 @@ By default, gene features are shown, which is why all the features are the same 
 
 3. Click on file 02 and then enter 1 and 15000 in the Min and Max "Range" boxes and click (change cutoffs)
 
-IMPORTANT: remember that the second Annotation file (LT2_Gifsy.gbk) has been inverted, This has been taken into account when entering the subregion range  
+  IMPORTANT: remember that the second Annotation file (LT2_Gifsy.gbk) has been inverted, This has been taken into account when entering the subregion range  
   
 4. Close the subregion window with (close)
 
@@ -117,7 +117,7 @@ IMPORTANT: remember that the second Annotation file (LT2_Gifsy.gbk) has been inv
 
  
 
-5. **CREATE FIGURE** as described in part 1A.
+6. **CREATE FIGURE** as described in part 1A.
 
 In the new image, the scale is still 5000 bp, but the image is zoomed in on the variable region. The minimum BLAST identity value is shown in the yellow dialog box after each figure is drawn – this can be used to calibrate the BLAST identity scale shown on the right (i.e. in this case the matches range from 100% (darkest) to 85% (lightest)). 
 
