@@ -1,0 +1,1 @@
+Options available using the command-line (non-graphical user interface)version of Easyfig
