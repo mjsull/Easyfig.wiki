@@ -13,7 +13,8 @@ Download the latest version of Easyfig (currently Easyfig\_linux\_2.1.tar.gz). E
 
 **There are some known issues running compiled versions of Python applications on Windows/Mac OS X. If Easyfig does not run using the above methods we recommend using the Linux/Unix/Windows cmd version. **
 
-**Linux/Unix/Windows cmd:** Easyfig\_2.x.py is executable from a
+**Linux/Unix/Windows cmd:**
+Easyfig\_2.x.py is executable from a
 terminal window in any Unix machine (including Mac OS X). Download the
 latest version of Easyfig (Easyfig.py) and save to
 desired location. Open a terminal window, navigate to the directory
