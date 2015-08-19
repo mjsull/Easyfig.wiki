@@ -1,0 +1,1 @@
+All options and screens available in Easyfig are described in detail.
