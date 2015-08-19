@@ -14,19 +14,10 @@ Download the latest version of Easyfig (currently Easyfig\_linux\_2.1.tar.gz). E
 **There are some known issues running compiled versions of Python applications on Windows/Mac OS X. If Easyfig does not run using the above methods we recommend using the Linux/Unix/Windows cmd version. **
 
 **Linux/Unix/Windows cmd:**
-Easyfig\_2.x.py is executable from a
-terminal window in any Unix machine (including Mac OS X). Download the
-latest version of Easyfig (Easyfig.py) and save to
-desired location. Open a terminal window, navigate to the directory
-where you saved Easyfig and type 'python Easyfig\_2.1.py' on the command
-line; this will launch the GUI. Alternatively, Easyfig\_2.x.py can be
-run on Windows or Mac OS X by rightclicking and choosing open with
-Python or Python Launcher. Using this version of Easyfig requires Python
-2.5 or later to be installed. This is available at http://python.org.
-The graphical user interface library used by Easyfig (Tkinter) is not
-included with some distributions of Linux and Mac OS X. We recommend
-reinstalling Python 2.7 from the Python website as Tkinter is included
-in the standard library.
+
+Easyfig.py is executable from a terminal window in any Unix machine (including Mac OS X). Download the latest version of Easyfig (Easyfig.py) and save to desired location. Open a terminal window, navigate to the directory here you saved Easyfig and type 'python Easyfig\_2.1.py' on the command line; this will launch the GUI.
+
+Alternatively, Easyfig.py can be run on Windows or Mac OS X by right-clicking and choosing open with Python or Python Launcher. Using this version of Easyfig requires Python 2.5 or later to be installed. This is available at http://python.org. The graphical user interface library used by Easyfig (Tkinter) is not included with some distributions of Linux and Mac OS X. We recommend reinstalling Python 2.7 from the Python website as Tkinter is included in the standard library.
 
 **Command-line version:**
 
