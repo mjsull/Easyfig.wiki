@@ -2,11 +2,11 @@
 
 Removes all files and resets preferences to default
 
-**File → Save Settings **
+**File → Save Settings**
 
 Saves all settings including preferences and filenames
 
-**File → Load Settings **
+**File → Load Settings**
 
 Loads a previously saved configuration
 
