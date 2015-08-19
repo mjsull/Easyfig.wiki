@@ -1,16 +1,16 @@
-**File â†’New Figure **
+**File → New Figure**
 
 Removes all files and resets preferences to default
 
-**File â†’ Save Settings **
+**File → Save Settings **
 
 Saves all settings including preferences and filenames
 
-**File â†’Load Settings **
+**File → Load Settings **
 
 Loads a previously saved configuration
 
-File â†’Preferences 
+File → Preferences 
 ------------------
 
 ![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/man14.png)
