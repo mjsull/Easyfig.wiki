@@ -9,9 +9,9 @@ cannot be used in conjunction with feature labels.
 
 ![](https://github.com/mjsull/Easyfig/blob/gh-pages/images/man13.png)
 
-**Feature labels** (available from Imageâ†’Annotation)
+**Feature labels**
 
-Labels genes (labels largest gene if label doesnâ€™t fit) on the top
+Labels genes (labels largest gene if label doesn't fit) on the top
 and/or bottom genome. Maximum length of gene name is 10 characters. Does
 not work in conjunction with feature legend. Cannot label top genome and
 include graph.
