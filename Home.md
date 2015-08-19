@@ -2,6 +2,6 @@ Easyfig is a Python application for creating linear comparison figures of multip
 
 If you have used Easyfig to create of figure for publication please cite
 
-> **Mitchell J. Sullivan, Nicola K. Petty and Scott A. Beatson. (2011)
-> Easyfig: a genome comparison visualiser. Bioinformatics; 27 (7):
-> 1009-1010**
+```Mitchell J. Sullivan, Nicola K. Petty and Scott A. Beatson. (2011)
+Easyfig: a genome comparison visualiser.
+Bioinformatics; 27 (7):1009-1010```
