@@ -15,12 +15,13 @@ Adding 2 integers after the annotation file will use that subregion of the annot
 
 *Example of source lines:*
 
+Genbank:
+
 ``` source 1..<sequence length>```
 
-Genbank
+EMBL:
 
 ```FT source 1..<sequence length>```
-EMBL
 
 If no additional arguments are given only 'CDS' features will be drawn
 
@@ -51,7 +52,7 @@ Create Scalable Vector Graphics (svg) file instead of bmp.
 
 **-filter**
 
-Filter small blast hits or annotations (< 4 pixels wide). \[off\]
+Filter small blast hits or annotations (\< 4 pixels wide). \[off\]
 
 ====GENERAL OPTIONS:
 
@@ -59,8 +60,9 @@ Filter small blast hits or annotations (< 4 pixels wide). \[off\]
 
 width of figure in pixels. \[5000\]
 
--ann\_height &lt;int&gt; height of annotations in figure (pixels).
-\[50\]
+**-ann\_height \<int\>**
+
+height of annotations in figure (pixels). \[50\]
 
 -blast\_height &lt;int&gt; height of blast hits in figure (pixels).
 \[100\]
