@@ -6,8 +6,7 @@ Usage: Easyfig.py -o figure.bmp \[additional options\] GenBank/EMBL/fasta GenBan
 This script should work on 1 to an infinite amount of GenBank/EMBL files
 (given enough memory)
 
-Adding 2 integers after the annotation file will crop the annotation
-file. Adding a R after the annotation file will reverse compliment it.
+Adding 2 integers after the annotation file will use that subregion of the annotation file to draw the figure. Adding a R after the annotation file will reverse compliment it.
 
 WARNING: Will overwrite output file without warning.
 
