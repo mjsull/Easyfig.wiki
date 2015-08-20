@@ -11,7 +11,7 @@ Download the latest version of Easyfig (currently Easyfig\_mac\_2.1.tar.gz) and 
 
 64Download the latest version of Easyfig (currently Easyfig\_linux\_2.1.tar.gz). Extract contents to the desired location. From within the downloaded folder run Easyfig by double-clicking on the Easyfig\_linux\_2.x binary file; ensure that the folder has been fully extracted and that Easyfig\_linux\_2.x is being run from within the folder.
 
-**There are some known issues running compiled versions of Python applications on Windows/Mac OS X. If Easyfig does not run using the above methods we recommend using the Linux/Unix/Windows cmd version. **
+**There are some known issues running compiled versions of Python applications on Windows/Mac OS X. If Easyfig does not run using the above methods we recommend using the Linux/Unix/Windows cmd version.**
 
 ### Running Easyfig as a Python script
 
