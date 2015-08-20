@@ -1,7 +1,7 @@
 Using Easyfig from the command-line
 ===================================
 
-Usage: Easyfig.py \[options\] GenBank/EMBL/fasta GenBank/EMBL/fasta GenBank/EMBL/fasta ...
+Usage: Easyfig.py -o figure.bmp \[additional options\] GenBank/EMBL/fasta GenBank/EMBL/fasta GenBank/EMBL/fasta ...
 
 This script should work on 1 to an infinite amount of GenBank/EMBL files
 (given enough memory)
@@ -15,9 +15,12 @@ WARNING: Will overwrite output file without warning.
 
 GenBank or EMBL file must have source line, or Sequence.
 
-' source 1..<sequence length>' or 'FT source 1..<sequence length>'
+``` source 1..<sequence length>```
 
-for GenBank / EMBL
+Genbank
+
+```FT source 1..<sequence length>```
+EMBL
 
 \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
 
@@ -30,7 +33,7 @@ Options:
 
 **-o \<path/to/file.bmp\>** 
 
-Specify output file. <REQUIRED!>
+Specify output file. \<REQUIRED!\>
 
 **-blastn** 
 
