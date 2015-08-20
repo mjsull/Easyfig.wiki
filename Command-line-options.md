@@ -28,26 +28,37 @@ If no additional arguments are given only 'CDS' features will be drawn
 
 Options:
 
--o <string> Specify output file. <REQUIRED!>
+**-o path/to/file.bmp** 
 
--blastn Generate blastn files automatically. Requires blastall or blast+
-in the path, Annotation file must have nucleotide sequence.
+Specify output file. <REQUIRED!>
 
-\[Default\]
+**-blastn** 
 
--tblastx Generate tblastx files automatically. Requires blastall or
+Generate blastn files automatically. Requires blastall or blast+
+in the path, Annotation file must have nucleotide sequence. \[Default\]
+
+**-tblastx**
+
+Generate tblastx files automatically. Requires blastall or
 blast+ in the path, Annotation file must have nucleotide sequence.
--blast\_files List of previously generated blast files, ordered. Query
+
+**-blast\_files**
+
+List of previously generated blast files, ordered. Query
 must be annotation file on top, reference annotation file on bottom.
 
--svg Create Scalable Vector Graphics (svg) file instead of bmp.
+**-svg** 
 
--filter Filter small blast hits or annotations (&lt; 4 pixels wide).
-\[F\]
+Create Scalable Vector Graphics (svg) file instead of bmp.
 
-GENERAL OPTIONS:
+**-filter**
 
--width &lt;int&gt; width of figure in pixels. \[5000\]
+Filter small blast hits or annotations (< 4 pixels wide). \[off\]
+
+====GENERAL OPTIONS:
+
+**-width <int>**
+width of figure in pixels. \[5000\]
 
 -ann\_height &lt;int&gt; height of annotations in figure (pixels).
 \[50\]
