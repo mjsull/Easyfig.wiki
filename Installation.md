@@ -19,7 +19,7 @@ Easyfig.py is executable from a terminal window in any OSX and Linux and from Po
 
 Alternatively, Easyfig.py can be run on Windows or Mac OS X by right-clicking and choosing open with Python or Python Launcher. Using this version of Easyfig requires Python 2.5 or later to be installed. This is available at http://python.org. The graphical user interface library used by Easyfig (Tkinter) is not included with some distributions of Linux and Mac OS X. We recommend reinstalling Python 2.7 from the Python website as Tkinter is included in the standard library.
 
-**Command-line version:**
+### Command-line version
 
 The command line version of Easyfig can now be executing the above binaries (or Python script) with any arguments.
 
