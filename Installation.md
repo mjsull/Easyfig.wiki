@@ -23,4 +23,4 @@ Alternatively, Easyfig.py can be run on Windows or Mac OS X by right-clicking an
 
 The command line version of Easyfig can now be executing the above binaries (or Python script) with any arguments.
 
-For more information please visit here.
+For more information please visit [here](https://github.com/mjsull/Easyfig/wiki/Command-line-options).
