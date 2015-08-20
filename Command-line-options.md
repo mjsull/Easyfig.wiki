@@ -9,11 +9,11 @@ This script should work on 1 to an infinite amount of GenBank/EMBL files
 
 Adding 2 integers after the annotation file will use that subregion of the annotation file to draw the figure. Adding a R after the annotation file will reverse compliment it.
 
-WARNING: Will overwrite output file without warning.
+**WARNING: Will overwrite output file without warning.**
 
-\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
+**GenBank or EMBL file must have source line, or DNA sequence present to determine length. DNA sequence must also be present to automatically generate BLAST comparisons.**
 
-GenBank or EMBL file must have source line, or Sequence.
+*Example of source lines:*
 
 ``` source 1..<sequence length>```
 
@@ -21,11 +21,6 @@ Genbank
 
 ```FT source 1..<sequence length>```
 EMBL
-
-\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
-
-The GenBank file preceding the blast file should always be the query the
-GenBank file after the blast file should always be the reference
 
 If no additional arguments are given only 'CDS' features will be drawn
 
