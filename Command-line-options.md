@@ -156,7 +156,7 @@ int4 int5 int6
 
 \[default 20 20 20 175 175 175\] &lt;gray&gt;
 
-**-blast\_col\_inv \<int1 int2 int3 int4 int5 int6**
+**-blast\_col\_inv \<int1 int2 int3 int4 int5 int6\>**
 
 Set if you want colour for inverted blast hits to be different.
 
