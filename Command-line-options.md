@@ -54,7 +54,7 @@ Create Scalable Vector Graphics (svg) file instead of bmp.
 
 Filter small blast hits or annotations (\< 4 pixels wide). \[off\]
 
-====GENERAL OPTIONS:
+##### GENERAL OPTIONS:
 
 **-width \<int\>**
 
@@ -86,10 +86,10 @@ Draw features of type &lt;string&gt; (case sensitive) in the color r g b
 with illustration type arrow, rectangle, pointer or frame. Default: light
 blue arrows.
 
-EXAMPLE: -f CDS 255 0 0 rect will draw all CDS features as a red
+EXAMPLE: ```-f CDS 255 0 0 rect``` will draw all CDS features as a red
 rectangle.
 
-If none specified easyFig automatically draws CDS features as light blue arrows.
+If none specified Easyfig automatically draws CDS features as light blue arrows.
 
 If you want a figure with no features drawn use -f F
 
@@ -105,7 +105,7 @@ thick. \[1\]
 **-genet &lt;int&gt;**
 outline of features is &lt;int&gt; pixels thick. \[1\]
 
-**-aln &lt;best/left/right/centre&gt;
+**-aln &lt;best/left/right/centre&gt;**
 
 Alignment of genomes \[centre\]
 
@@ -128,12 +128,14 @@ None: No legend or gene labelling &lt;default&gt;
 
 Where to get feature name from \[gene\]
 
-BLAST OPTIONS:
+##### BLAST OPTIONS:
 
 **-e &lt;float&gt;**
+
 maxmimum e value of blast hits to be drawn. \[0.001\]
 
 **-i &lt;float&gt;**
+
 minimum identity value of blast hits to be drawn. \[0\]
 
 **-min\_length &lt;int&gt;**
@@ -141,6 +143,7 @@ minimum identity value of blast hits to be drawn. \[0\]
 minimum length of blast hits to be drawn. \[0\]
 
 **-blast\_col &lt;red/blue&gt;**
+
 changes blast hits to gradient of red or blue
 
 Alternitively &lt;int1 int2 int3 int4 int5 int6&gt; defines color
@@ -160,7 +163,7 @@ Set if you want colour for inverted blast hits to be different.
 
 outline of blast hits. \[T\]
 
-GRAPH OPTIONS:
+##### GRAPH OPTIONS
 
 **-G &lt;GCContent/GCSkew/Coverage/Custom \[filename\]&gt;**
 
