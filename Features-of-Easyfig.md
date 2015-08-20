@@ -1,1 +1,1 @@
-All options and screens available in Easyfig are described in detail.
+A description of how to select subregions of your annotation files and customise your figure with graphs, labels, legends and more.
