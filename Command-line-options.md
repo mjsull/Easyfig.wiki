@@ -1,9 +1,8 @@
-Using Easyfig from the command-line
-===================================
+====Using Easyfig from the command-line
 
-Usage: 
+=====Usage 
 
-```$ Easyfig.py -o figure.bmp \[additional options\] GenBank/EMBL/fasta GenBank/EMBL/fasta GenBank/EMBL/fasta ...```
+```$ Easyfig.py -o figure.bmp [additional options] GenBank/EMBL/fasta GenBank/EMBL/fasta GenBank/EMBL/fasta ...```
 
 This script should work on 1 to an infinite amount of GenBank/EMBL files
 (given enough memory)
