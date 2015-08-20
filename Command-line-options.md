@@ -64,40 +64,54 @@ width of figure in pixels. \[5000\]
 
 height of annotations in figure (pixels). \[50\]
 
--blast\_height &lt;int&gt; height of blast hits in figure (pixels).
-\[100\]
+**-blast\_height &lt;int&gt;**
 
--f1 &lt;T/F&gt; draw colour gradient figure for blast hits. \[F\]
+height of blast hits in figure (pixels). \[100\]
 
--f2 &lt;int&gt; draw scale figure &lt;int&gt; base pairs long. \[0\]
+**-f1 &lt;T/F&gt;**
 
--uncomp &lt;T/F&gt; Do not compress figure. \[F\]
+draw colour gradient figure for blast hits. \[F\]
 
--f &lt;string&gt; \[r g b\] \[arrow/rect/pointer/frame\]
+**-f2 &lt;int&gt;**
+
+draw scale figure &lt;int&gt; base pairs long. \[0\]
+
+**-uncomp &lt;T/F&gt;**
+
+Do not compress figure. \[F\]
+
+**-f &lt;string&gt; \[r g b\] \[arrow/rect/pointer/frame\]**
 
 Draw features of type &lt;string&gt; (case sensitive) in the color r g b
-with illustration type arrow, rectangle, pointer or frame. Default light
+with illustration type arrow, rectangle, pointer or frame. Default: light
 blue arrows.
 
 EXAMPLE: -f CDS 255 0 0 rect will draw all CDS features as a red
 rectangle.
 
-if none specified easyFig automatically draws CDS features.
+If none specified easyFig automatically draws CDS features as light blue arrows.
 
 If you want a figure with no features drawn use -f F
 
--glt &lt;int&gt; Genome line is &lt;int&gt; pixels thick \[5\]
+**-glt &lt;int&gt;**
 
--exont &lt;int&gt; exon lines joining introns are &lt;int&gt; pixels
+Genome line is &lt;int&gt; pixels thick \[5\]
+
+**-exont &lt;int&gt;**
+
+exon lines joining introns are &lt;int&gt; pixels
 thick. \[1\]
 
--genet &lt;int&gt; outline of features is &lt;int&gt; pixels thick.
-\[1\]
+**-genet &lt;int&gt;**
+outline of features is &lt;int&gt; pixels thick. \[1\]
 
--aln &lt;best/left/right/centre&gt; \[centre\] Alignment of genomes best
-aligns feature file perpendicular to best blast hit.
+**-aln &lt;best/left/right/centre&gt;
 
--legend &lt;single/double/top/bottom/both/None&gt;
+Alignment of genomes \[centre\]
+
+\<best\> aligns feature file perpendicular to best blast hit.
+
+**-legend &lt;single/double/top/bottom/both/None&gt;**
 
 Single: Gene names in single column
 
@@ -110,17 +124,26 @@ bottom feature files genes labelled above and below genome.
 
 None: No legend or gene labelling &lt;default&gt;
 
--leg\_name Where to get feature name from \[gene\]
+**-leg\_name \<string\>**
+
+Where to get feature name from \[gene\]
 
 BLAST OPTIONS:
 
--e &lt;float&gt; maxmimum e value of blast hits to be drawn. \[0.001\]
+**-e &lt;float&gt;**
+maxmimum e value of blast hits to be drawn. \[0.001\]
 
--i &lt;float&gt; minimum identity value of blast hits to be drawn. \[0\]
+**-i &lt;float&gt;**
+minimum identity value of blast hits to be drawn. \[0\]
 
--min\_length &lt;int&gt; minimum length of blast hits to be drawn. \[0\]
--blast\_col &lt;red/blue&gt; changes blast hits to gradient of red or
-blue alternitively &lt;int1 int2 int3 int4 int5 int6&gt; defines color
+**-min\_length &lt;int&gt;**
+
+minimum length of blast hits to be drawn. \[0\]
+
+**-blast\_col &lt;red/blue&gt;**
+changes blast hits to gradient of red or blue
+
+Alternitively &lt;int1 int2 int3 int4 int5 int6&gt; defines color
 gradient for blast hits
 
 worst blast hit reported will be color int1 int2 int3 where int 1 2 3 is
@@ -129,56 +152,71 @@ int4 int5 int6
 
 \[default 20 20 20 175 175 175\] &lt;gray&gt;
 
--blast\_col\_inv Colour for inverted blast hits. -bo &lt;T/F&gt; Black
+**-blast\_col\_inv \<int1 int2 int3 int4 int5 int6**
+
+Set if you want colour for inverted blast hits to be different.
+
+**-bo &lt;T/F&gt;**
+
 outline of blast hits. \[T\]
 
 GRAPH OPTIONS:
 
--G &lt;GCContent/GCSkew/Coverage/Custom \[filename\]&gt;
+**-G &lt;GCContent/GCSkew/Coverage/Custom \[filename\]&gt;**
 
 Plot GC Content, GC Skew, Coverage or Custom graph. if Coverage or
-Custom filename for ace or custom file needs
+Custom filename for ace or custom file needs to be provided. Details on how to make custom graph files in manual.
 
-to be provided. Details on how to make custom graph files in manual.
+**-wind\_size &lt;int&gt;**
 
--wind\_size &lt;int&gt; Window size for calculating GC content/GC skew.
-\[1000\]
+Window size for calculating GC content/GC skew. \[1000\]
 
--step &lt;int&gt; Step size for calculating GC content/GC skew. \[1000\]
+**-step &lt;int&gt;**
 
--line &lt;T/F&gt; Draw graph as a line graph. \[T\]
+Step size for calculating GC content/GC skew. \[1000\]
 
--axis\_t Thickness of X axis. \[1\]
+**-line &lt;T/F&gt;**
 
--pos\_col &lt;int int int&gt; RGB colour of positive values in graph.
-\[Red\] -neg\_col &lt;int int int&gt; RGB colour of negative values in
-graph. \[Blue\]
+Draw graph as a line graph. \[T\]
 
--g\_height &lt;int&gt; height of graph in pixels. \[50\]
+**-axis\_t \<int\>**
 
--gap gap between graph and annotations. \[10\]
+Thickness of X axis (pixels). \[1\]
 
--y\_max Maximum y value \[Default: max Y calculated.\]
+**-pos\_col &lt;int int int&gt;**
 
-EXAMPLES:
+RGB colour of positive values in graph. \[Red\]
 
-Easyfig\_CL\_1.2.py -filter -o outfile.bmp genbank1.gbk genbank2.gbk
-genbank3.gbk
+**-neg\_col &lt;int int int&gt;**
+
+RGB colour of negative values in graph. \[Blue\]
+
+**-g\_height &lt;int&gt;**
+
+height of graph in pixels. \[50\]
+
+**-gap \<int\>**
+
+gap between graph and annotations. \[10\]
+
+**-y\_max \<int\>**
+
+Maximum y value \[Default: max Y calculated.\]
+
+##### EXAMPLES:
+
+```Easyfig.py -filter -o outfile.bmp genbank1.gbk genbank2.gbk genbank3.gbk```
 
 Easiest way to generate a simple comparison file between three (or more)
 annotation files. Shows CDS features as red arrows.
 
-Easyfig\_CL\_1.2.py -o outfile.bmp -e 0.00001 -f gene frame 0 0 255 -G
-GCContent ann1.embl ann2.gbk ann3.gbk ann4.embl
+```Easyfig.py -o outfile.bmp -e 0.00001 -f gene frame 0 0 255 -G GCContent ann1.embl ann2.gbk ann3.gbk ann4.embl```
 
 Generate a blastn comparison between 4 annotation files, Display genes
 as blue arrows in frame. Only report blast hits under 0.00001 expect
 value. Display the GC content of each file as a graph.
 
-Easyfig\_CL\_1.2.py -tblastx -o outfile.svg -svg ann1.embl 1 10000
-ann2.embl 1
-
-10000 R
+```Easyfig.py -tblastx -o outfile.svg -svg ann1.embl 1 10000 ann2.embl 1 10000 R```
 
 Show a tblastx comparison of the first 10000 base pairs of ann1.embl and
 ann2.embl
