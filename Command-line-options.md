@@ -28,7 +28,7 @@ If no additional arguments are given only 'CDS' features will be drawn
 
 Options:
 
-**-o path/to/file.bmp** 
+**-o \<path/to/file.bmp\>** 
 
 Specify output file. <REQUIRED!>
 
@@ -57,7 +57,8 @@ Filter small blast hits or annotations (< 4 pixels wide). \[off\]
 
 ====GENERAL OPTIONS:
 
-**-width <int>**
+**-width \<int\>**
+
 width of figure in pixels. \[5000\]
 
 -ann\_height &lt;int&gt; height of annotations in figure (pixels).
