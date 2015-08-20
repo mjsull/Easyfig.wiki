@@ -119,8 +119,9 @@ Double: Gene names in two columns
 
 Top: Top feature file genes labelled above figure
 
-Bottom: Bottom feature file genes labelled below figure Both: Top and
-bottom feature files genes labelled above and below genome.
+Bottom: Bottom feature file genes labelled below figure
+
+Both: Top and bottom feature files genes labelled above and below genome.
 
 None: No legend or gene labelling &lt;default&gt;
 
