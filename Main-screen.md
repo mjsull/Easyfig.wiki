@@ -30,7 +30,12 @@ it again under the new name.
 vector graphics (svg). SVG files require an image viewer such as
 photoshop or GIMP, but are much better quality than bmp files and easier
 to manipulate. We recommend Inkscape, a free open source image editor
-for viewing and manipulating SVG files.
+for viewing and manipulating SVG files. Figures may also be previewed
+by selecting preview as a filetype. 1:1 shows the image at designated size
+(1 pixel in image = 1 pixel on screen). Shrink fits the image to screen.
+Colours may not be accurately reproduced due to shortcomings of Tkinter.
+
+
 
 **Create Figure:** Creates the figure at the location specified in Save
 As. Will overwrite previous figures without warning
