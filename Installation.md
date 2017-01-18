@@ -5,7 +5,9 @@ application rather than a folder: simply double-click the application to launch 
 
 ### OSX 
 
-Download the latest version of Easyfig (currently Easyfig\_mac\_2.1.tar.gz) and double click on the download to extract contents. Double-click on the Easyfig\_2.x application to run Easyfig (known to work on Mac OS X versions 10.5 and 10.6).
+Download the latest version of Easyfig (currently Easyfig\_mac\_2.1.tar.gz) and double click on the download to extract contents. Double-click on the Easyfig application to run Easyfig (known to work on Mac OS X versions 10.5 and 10.6).
+
+With later versions you may need to "Allow apps downloaded from anywhere", this option can be Preferences -> Security and Privacy (OSX Version 10.11).
 
 ### Linux
 
