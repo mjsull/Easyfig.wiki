@@ -214,7 +214,7 @@ Maximum y value \[Default: max Y calculated.\]
 Easiest way to generate a simple comparison file between three (or more)
 annotation files. Shows CDS features as red arrows.
 
-```Easyfig.py -o outfile.bmp -e 0.00001 -f gene frame 0 0 255 -G GCContent ann1.embl ann2.gbk ann3.gbk ann4.embl```
+```Easyfig.py -o outfile.bmp -e 0.00001 -f gene 0 0 255 frame -G GCContent ann1.embl ann2.gbk ann3.gbk ann4.embl```
 
 Generate a blastn comparison between 4 annotation files, Display genes
 as blue arrows in frame. Only report blast hits under 0.00001 expect
