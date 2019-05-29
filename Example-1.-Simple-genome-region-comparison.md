@@ -1,4 +1,4 @@
-In this example we will compare two ~50 Kb prophage regions from different _Salmonella_ genomes. The files needed for this example are in Easyfig_example1_files. (available to download from http://sourceforge.net/projects/easyfig/files/)
+In this example we will compare two ~50 Kb prophage regions from different _Salmonella_ genomes. The files needed for this example are in Easyfig_example1_files. (available to download from http://mjsull.github.io/Easyfig/files.html)
 
 #### A: Comparison of two genomic regions.
 
