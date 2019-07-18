@@ -1,1 +1,0 @@
-EasyFig: Easy genome comparison figures
