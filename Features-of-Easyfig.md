@@ -1,1 +1,1 @@
-A description of how to select subregions of your annotation files and customise your figure with graphs, labels, legends and more..
+A description of how to select subregions of your annotation files and customise your figure with graphs, labels, legends and more.
